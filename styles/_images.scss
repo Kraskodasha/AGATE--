@@ -1,0 +1,21 @@
+.images {
+    padding: 100px 24px;
+}
+
+@media screen and (max-width: 1440px) {
+    .images {
+        padding: 100px 12px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .images {
+        padding: 80px 15px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .images {
+        padding: 70px 24px;
+    }
+}

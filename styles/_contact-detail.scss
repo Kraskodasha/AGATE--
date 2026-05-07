@@ -1,0 +1,39 @@
+.contact-detail {
+   margin: 60px auto; 
+
+   &__item {
+    color: $primary-color; 
+    line-height: 49.66px;
+    font-size: 2.1875rem;
+   }
+
+   &__item a {
+    color: $primary-color;
+   }  
+   
+   &__item a:hover {
+    @include state-on-hover;
+   }
+}
+
+@media screen and (max-width: 1024px){
+    .contact-detail {
+        margin: 50px auto; 
+     
+        &__item {
+         line-height: 35.47px;
+         font-size: 1.5625rem;
+        }   
+    }  
+}
+
+@media screen and (max-width: 768px){
+    .contact-detail {
+        margin: 40px auto; 
+     
+        &__item {
+        line-height: 31.21px;
+        font-size: 1.375rem;
+        }   
+    }  
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://kit.fontawesome.com/cea6b6991c.js" crossorigin="anonymous"></script>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" 
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <title>AGATE</title>
+</head>
+
+<body>
+    <div class="background">
+        <header class="header">
+            <a href="#" class="logo">AGATE</a>
+            <nav class="navigation-menu">
+                <a href="#about-restaurant" class="navigation-menu__item">О ресторане</a>
+                <a href="#dishes" class="navigation-menu__item">Меню</a>
+                <a href="#contacts" class="navigation-menu__item">Контакты</a>
+            </nav>
+        </header>
+        <section class="restaurant">
+            <h1 class="title">РЕСТОРАН АВТОРСКОЙ КУХНИ</h1>
+            <p class="restaurant__text">Легкая атмосфера, европейская и азиатская кухня</p>
+            <a href="#contacts" class="button button--white">Связаться с нами</a>
+        </section>
+    </div>
+    <main>
+        <section class="about-restaurant" id="about-restaurant">
+            <p class="about-restaurant__text">Мы понравимся вам своей легкой атмосферой, уровнем кухни и подачей блюд.
+                Мы любим аристократичную
+                простоту в интерьере, хорошую музыку и неповторимый ризотто нашего шефа, Максима Болова.</p>
+        </section>
+
+        <section class="images">
+            <div class="gallery">
+                <div class="gallery__image"><img src="img/Bare_stand.png" alt="Барная стойка ресторана"></div>
+                <div class="gallery__image"><img src="img/Lunch.png" alt="Обед"></div>
+                <div class="gallery__image"><img src="img/Dinner.png" alt="Ужин"></div>
+                <div class="gallery__image"><img src="img/Breakfast.png" alt="Завтрак"></div>
+                <div class="gallery__image"><img src="img/Restaurant.png" alt="Зал ресторана"></div>
+                <div class="gallery__image"><img src="img/Dessert.png" alt="Подача десерта"></div>
+            </div>
+        </section>
+
+        <section class="dishes" id="dishes">
+            <h3 class="designation">Избранные блюда нашего меню</h3>
+            <p class="dishes__text">Осеннее меню от шеф повара</p>
+
+            <div class="dish-card-container">
+                <article class="dish-card dish-card--red">
+                    <div class="dish-card__image"><img src="img/Pumpckin_soup.png" alt="Тыквенный суп"></div>
+                    <div class="dish-description">
+                        <h4 class="dish-description__title">Тыквенный суп</h4>
+                        <p class="dish-description__text">Осенний тыквенный суп. В игридиентах тыква, шампиньоны, щепотка
+                            мускатного ореха.</p>
+                        <p class="dish-description__price">1980р.</p>
+                    </div>
+                </article>
+                <article class="dish-card dish-card--green">
+                    <div class="dish-card__image"><img src="img/Parpadelle.png" alt="Парпаделле"></div>
+                    <div class="dish-description">
+                        <h4 class="dish-description__title">Парпаделле</h4>
+                        <p class="dish-description__text">Итальянская паста с богатым вкусом свеклы и томатным песто, подается
+                            с базиликом и горошком.</p>
+                        <p class="dish-description__price">1400р.</p>
+                    </div>
+                </article>
+                <article class="dish-card dish-card--orange">
+                    <div class="dish-card__image"><img src="img/Linch_salad.png" alt="Линч салат"></div>
+                    <div class="dish-description">
+                        <h4 class="dish-description__title">Линч салат</h4>
+                        <p class="dish-description__text">Питательный утренний салат - это просто белковая бомба для любителей
+                            фитнеса.</p>
+                        <p class="dish-description__price">1300р.</p>
+                    </div>
+                </article>
+            </div>
+            <a href="#" class="button button--black">Посмотреть меню</a>
+        </section>
+
+        <section class="about-chef">
+            <img src="img/Chef-photo.png" alt="Фотграфия шеф-повара" class="photo">
+            <h3 class="designation">Максим Болов</h3>
+            <p class="about-chef__name">Шев повар AGATE</p>
+            <p class="about-chef__text">Максим - ученик известного шеф повара Ерика Крауа. Принимает участие в
+                крупнейших воркшопах, работал в
+                ресторанах Франции, Бельгии и Финляндии. У Максима всегда свежее авторское видение меню.</p>
+        </section>
+    </main>
+
+        <footer class="contacts" id="contacts">
+            <h2 class="contacts__title">Свяжитесь с нами</h2>
+            <ul class="contact-detail">
+                <li class="contact-detail__item"><a href="tel:+11234567890">+ 1 123 456 78 90</a></li>
+                <li class="contact-detail__item"><a href="mailto:agate@yandex.com">agate@yandex.com</a></li>
+                <li class="contact-detail__item"><a href="https://yandex.by/maps/2/saint-petersburg/house/naberezhnaya_obvodnogo_kanala_75/Z0kYdQJhT0AAQFtjfXVwdHtgYA==/?ll=30.351657%2C59.915734&source=serp_navig&z=16">Обводной канал, 75а. Санкт-Петербург</a></li>
+            </ul>
+            <p class="contacts__text">Мы открыты ежедневно в 12:00 - 12:00</p>
+            <div class="social-icons">
+                <a href="https://facebook.com/" class="social-icons__item">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://twitter.com/" class="social-icons__item">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+                <a href="https://www.instagram.com/" class="social-icons__item">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+            <a href="#top" id="button-up" class="button-up"></a>
+        </footer>
+</body>
+
+</html>

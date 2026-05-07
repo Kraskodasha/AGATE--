@@ -1,0 +1,17 @@
+.dish-card-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+@media screen and (max-width: 1024){
+    .dish-card-container {
+        margin-bottom: 45px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .dish-card-container {
+        flex-direction: column;
+    }
+}

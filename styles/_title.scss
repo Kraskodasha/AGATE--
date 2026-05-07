@@ -1,0 +1,23 @@
+.title {
+    font-size: 5.3125rem;
+    margin: 0 auto;
+    color: $primary-color;
+    max-width: 1070px;
+    line-height: 103.43px;
+}
+
+@media screen and (max-width: 1024px) {
+    .title {
+        font-size: 3.75rempx;
+        max-width: 697px;
+        line-height: 73.01px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        font-size: 3.125rem;
+        max-width: 329px;
+        line-height: 57.65px;
+    }
+}

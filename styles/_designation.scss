@@ -1,0 +1,19 @@
+.designation {
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 50.12px;
+}
+
+@media screen and (max-width: 1024px) {
+    .designation {
+        font-size: 2.1875rem;
+        line-height: 43.86px;
+    }    
+}
+
+@media screen and (max-width: 768px) {
+    .designation {
+        font-size: 1.875rem;
+        line-height: 37.59px;
+    }    
+}
